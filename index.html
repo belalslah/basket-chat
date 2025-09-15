@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; connect-src 'self' https://cloud.flowiseai.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <meta name="description" content="سلة الحياة - محادثة ذكية حول العبوات الصديقة للبيئة والاستدامة">
+    <meta name="keywords" content="سلة الحياة, عبوات صديقة للبيئة, إعادة تدوير, استدامة, محادثة ذكية">
+    <meta name="author" content="سلة الحياة">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="سلة الحياة • محادثة ذكية">
+    <meta property="og:description" content="اسأل عن العبوات الصديقة للبيئة والاستدامة">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_SA">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="سلة الحياة • محادثة ذكية">
+    <meta name="twitter:description" content="اسأل عن العبوات الصديقة للبيئة والاستدامة">
+    <title>سلة الحياة • محادثة ذكية</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Full Screen Chat Interface -->
+    <div class="fullscreen-chat">
+        <!-- Chat Header -->
+        <div class="chat-header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="strawberry-logo">
+                        <i class="fas fa-seedling"></i>
+                        <div class="strawberry-seeds">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="title-section">
+                        <h1>سلة الحياة</h1>
+                        <span class="subtitle">محادثة ذكية</span>
+                    </div>
+                </div>
+                <div class="chat-status">
+                    <div class="status-indicator online"></div>
+                    <span>متاح الآن</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chat Messages Area -->
+        <div class="chat-messages-container">
+            <div class="chat-messages" id="chatMessages">
+                <div class="welcome-message">
+                    <div class="strawberry-welcome">
+                        <div class="strawberry-icon">🍓</div>
+                        <h2>مرحباً بك في سلة الحياة</h2>
+                        <p>اسأل أي سؤال وسأكون سعيداً لمساعدتك</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Starter Prompts -->
+        <div class="starter-prompts-container">
+            <div class="starter-prompts">
+                <h3>ابدأ محادثتك</h3>
+                <div class="prompts-grid">
+                    <button class="starter-prompt-btn" data-question="هل العبوات صديقة للبيئة؟">
+                        <i class="fas fa-leaf"></i>
+                        <span>هل العبوات صديقة للبيئة؟</span>
+                    </button>
+                    <button class="starter-prompt-btn" data-question="هل العبوات قابلة لإعادة التدوير؟">
+                        <i class="fas fa-recycle"></i>
+                        <span>هل العبوات قابلة لإعادة التدوير؟</span>
+                    </button>
+                    <button class="starter-prompt-btn" data-question="ما هي المواد المستخدمة في تصنيع العبوات؟">
+                        <i class="fas fa-cogs"></i>
+                        <span>ما هي المواد المستخدمة في تصنيع العبوات؟</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chat Input -->
+        <div class="chat-input-container">
+            <div class="chat-input-wrapper">
+                <div class="input-field">
+                    <input type="text" id="messageInput" placeholder="اكتب رسالتك هنا..." autocomplete="off">
+                    <button id="sendButton" class="send-button">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Pattern -->
+    <div class="background-pattern">
+        <div class="strawberry-pattern"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
